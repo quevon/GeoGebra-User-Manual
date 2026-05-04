@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>GeoGebra Geometry User Manual</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        color: white;
+      }
+
+      .hero {
+        min-height: 100vh;
+        min-height: 100dvh;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+
+        background:
+          linear-gradient(rgba(20, 20, 40, 0.75), rgba(20, 20, 40, 0.85)),
+          url("https://images.unsplash.com/photo-1635070041078-e363dbe005cb");
+        background-size: cover;
+        background-position: center;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-radius: 16px;
+        padding: 40px 30px;
+        max-width: 650px;
+        width: 100%;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        animation: fadeIn 1s ease;
+      }
+
+      h1 {
+        font-size: 40px;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+
+      h2 {
+        font-weight: 300;
+        font-size: 20px;
+        margin-bottom: 10px;
+        opacity: 0.9;
+      }
+
+      .subtitle {
+        font-size: 15px;
+        opacity: 0.8;
+        margin-bottom: 10px;
+      }
+
+      .description {
+        font-size: 15px;
+        line-height: 1.6;
+        opacity: 0.9;
+        margin-bottom: 25px;
+      }
+
+      .author {
+        margin-bottom: 30px;
+        font-size: 14px;
+        opacity: 0.75;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 14px 32px;
+        font-size: 16px;
+        font-weight: 500;
+        background: linear-gradient(135deg, #ff8c42, #ff5e62);
+        color: white;
+        text-decoration: none;
+        border-radius: 50px;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 20px rgba(255, 94, 98, 0.4);
+      }
+
+      .btn:hover {
+        transform: translateY(-2px) scale(1.03);
+        box-shadow: 0 8px 25px rgba(255, 94, 98, 0.6);
+      }
+
+      .footer {
+        position: absolute;
+        bottom: 20px;
+        width: 100%;
+        text-align: center;
+        font-size: 13px;
+        opacity: 0.6;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (max-width: 600px) {
+        h1 {
+          font-size: 26px;
+        }
+
+        h2 {
+          font-size: 18px;
+        }
+
+        .card {
+          padding: 25px 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hero">
+      <div class="card">
+        <h1>📐 GeoGebra Geometry</h1>
+        <h2>User Manual</h2>
+
+        <p class="subtitle">(A Guide for Students)</p>
+
+        <p class="description">
+          Master GeoGebra Geometry with a modern, student-friendly guide
+          designed to help you visualize concepts, explore constructions, and
+          solve problems with confidence.
+        </p>
+
+        <div class="author">Created by <strong>Melanis Baldea</strong></div>
+
+        <a href="manual.pdf" target="_blank" class="btn"> View User Manual </a>
+      </div>
+
+      <div class="footer">© 2026 All Rights Reserved</div>
+    </div>
+  </body>
+</html>
